@@ -2,6 +2,6 @@
   "enabled": true,
   "effect": "snow",
   "message": "🎄 Boas Festas!",
-  "video_url": "raw.githubusercontent.com/andreoy1988/smartflintstones-/blob/main/gemini_generated_video_3ae9a4a8.mp4",
+  "video_url": "https://raw.githubusercontent.com/andreoy1988/smartflintstones-/main/gemini_generated_video_3ae9a4a8.mp4",
   "video_frequency": "always"
 }
